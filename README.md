@@ -1,11 +1,11 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Konklusyon na ng thesis
+Yeah, I did have plans for this codebase but I think it's better to end it this way.
+So much things I would have liked to do but time to move on.
+Just check thw wiki maybe I will list there the knowledge of this thesis.
+O7, May the next frontend be a lot better.
+Do better.
 
 ---
 
