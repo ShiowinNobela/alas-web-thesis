@@ -1,7 +1,7 @@
 import ShowcaseButton from '@/components/bigComponents/ShowcaseButton';
 import { Button } from '@/components/ui/button';
 import { motion } from 'framer-motion';
-import { FlameIcon, StarIcon, ArrowRightIcon } from 'lucide-react';
+import { ArrowRightIcon } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 const container = {
